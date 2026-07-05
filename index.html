@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="google8b283b879be8242b" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIS DATA HUB | Premium NFT Animated</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP for High-End NFT-Style Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-[#08070b] text-white font-outfit overflow-x-hidden selection:bg-purple-500 selection:text-white">
+
+    <!-- Glowing Background Orbs -->
+    <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[150px] pointer-events-none"></div>
+    <div class="absolute top-1/3 right-1/4 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[180px] pointer-events-none"></div>
+
+    <!-- Header Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-[#08070b]/80 backdrop-blur-xl border-b border-white/5 transition-all duration-300 header-container">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3 logo-anim">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-purple-600 to-blue-500 flex items-center justify-center font-bold text-xl shadow-[0_0_20px_rgba(147,51,234,0.3)]">
+                    G
+                </div>
+                <span class="font-bold text-2xl tracking-wider uppercase">Gis<span class="text-purple-500">-Data</span><span class="font-bold text-2xl tracking-wider uppercase">-Hub
+            </div>
+            <!-- Naya Replace kiya hua code: -->
+            <div class="relative w-64 md:w-96 search-anim">
+                <i class="fas fa-search absolute left-4 top-3.5 text-gray-500"></i>
+                <!-- autocomplete="off" is critical here -->
+                <input type="text" id="searchInput" autocomplete="off" placeholder="Search data sources, items, collections..." 
+                       class="w-full pl-11 pr-4 py-2.5 bg-white/5 border border-white/10 rounded-2xl text-sm text-white placeholder-gray-500 focus:border-purple-500 focus:bg-white/10 outline-none transition-all shadow-inner">
+                
+                <!-- NAYA: Live Search Results Dropdown Container -->
+                <div id="searchDropdown" class="absolute left-0 w-full mt-2 bg-[#1a1820] border border-white/10 rounded-xl shadow-2xl hidden z-50 max-h-72 overflow-y-auto">
+                    <!-- Results JS ke through yahan aayenge -->
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Intro Section -->
+    <section class="relative pt-40 pb-20 px-6">
+        <div class="max-w-8xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="hero-text-side">
+                <h1 id="heroTitle" class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight uppercase tracking-tight">
+                    "Motivation is merely an execution command, but only discipline sustains the loop."</span>
+                </h1>
+                <p id="heroDesc" class="text-gray-400 text-lg md:text-xl max-w-xl mb-10 font-light leading-relaxed">
+                    Secure and structured spatial datasets, imagery resources, and environment tools engineered for modern analysis.
+                </p>
+               <div class="flex flex-wrap gap-4 hero-btns">
+    <a href="#cardContainer" class="glow-btn px-8 py-3.5 rounded-full bg-purple-600 hover:bg-purple-700 text-white font-semibold transition-all">
+        Explore Hub
+    </a>
+    <a href="https://www.linkedin.com/in/ankur-verma-748449376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="glow-btn px-8 py-3.5 rounded-full bg-[#0a66c2] hover:bg-blue-700 text-white font-semibold transition-all">
+        LinkedIn
+    </a>
+    <a href="https://skylinegeoinformatics.org/" target="_blank" class="glow-btn px-8 py-3.5 rounded-full bg-teal-600 hover:bg-teal-700 text-white font-semibold transition-all">
+        Institute
+    </a>
+    <a href="https://www.youtube.com/channel/UCc0PjvT1bXuXpnJyYtNRgxw" target="_blank" class="glow-btn px-8 py-3.5 rounded-full bg-red-600 hover:bg-red-700 text-white font-semibold transition-all">
+        YouTube
+    </a>
+</div>
+            </div>
+            
+            <!-- Live NFT Featured Visual Card -->
+            <!-- Naya Replace kiya hua code: -->
+<div class="relative w-full max-w-md mx-auto lg:ml-auto hero-card-side self-start lg:-mt-16">
+<!-- Core Architecture Tags -->
+<div class="mt-8 flex flex-col lg:items-end gap-3 opacity-70 hover:opacity-100 transition-opacity duration-300">
+    <p class="text-[10px] text-gray-500 uppercase tracking-[0.2em] font-bold">Core Architecture & Analysis</p>
+    <div class="flex flex-wrap lg:justify-end gap-2 max-w-sm">
+        <span class="px-3 py-1.5 bg-[#111015] border border-white/10 rounded-lg text-xs font-mono text-purple-400 hover:border-purple-500/50 transition-colors shadow-sm">Google Earth Engine</span>
+        <span class="px-3 py-1.5 bg-[#111015] border border-white/10 rounded-lg text-xs font-mono text-blue-400 hover:border-blue-500/50 transition-colors shadow-sm">Python / ArcPy</span>
+        <span class="px-3 py-1.5 bg-[#111015] border border-white/10 rounded-lg text-xs font-mono text-green-400 hover:border-green-500/50 transition-colors shadow-sm">UAV Mapping</span>
+        <span class="px-3 py-1.5 bg-[#111015] border border-white/10 rounded-lg text-xs font-mono text-orange-400 hover:border-orange-500/50 transition-colors shadow-sm">Smart Geometry Cleaning</span>
+    </div>
+</div>
+    <div class="relative rounded-[2rem] overflow-hidden p-4 bg-white/5 border border-white/10 backdrop-blur-md shadow-2xl group">
+        <!-- ... video and inner content ... -->
+                    <div class="relative h-80 rounded-2xl overflow-hidden mb-4">
+                        <video src="uppervideo.mp4" autoplay loop muted playsinline class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"></video>
+                        <div class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1.5 rounded-full text-xs font-bold border border-white/10 flex items-center gap-2">
+                            <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span> Live Mapping Data
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center px-2 pb-2">
+                        <div>
+                            <h3 class="font-bold text-xl tracking-wide">Decadal LULC Grid</h3>
+                            <p class="text-purple-400 text-sm font-medium">@ankurverma</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-gray-500 text-[10px] uppercase tracking-widest font-semibold">Decadal Volume</p>
+                            <p class="font-mono text-lg font-bold text-green-400">200+ Codes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Marketplace Content Grid -->
+    <main class="max-w-7xl mx-auto px-6 py-12 flex-grow relative z-10">
+        
+        <div class="flex items-center gap-4 mb-12 title-section-anim">
+            <span class="w-2 h-8 bg-purple-500 rounded-full shadow-[0_0_15px_rgba(168,85,247,1)]"></span>
+            <h2 class="text-3xl md:text-4xl font-extrabold uppercase tracking-wider">Top Collections</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="cardContainer">
+
+            <!-- Card 1 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-orange-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/indian-satellite.jpg" onerror="this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600'" alt="Indian Satellite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-orange-400 border border-orange-500/20">
+                        ISRO Open Portals
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-orange-400 transition-colors">Indian Satellite Data</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">5 Premium Vectors</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://bhuvan-app3.nrsc.gov.in/data/download/index.php" target="_blank">Bhuvan Open Data Download</a></li>
+                        <li class="link-node"><a href="https://bhoonidhi.nrsc.gov.in/bhoonidhi/" target="_blank">ISRO Bhoonidhi (Multi-Sensor)</a></li>
+                        <li class="link-node"><a href="https://gadm.org/download_country.html" target="_blank">GADM-Shapefile-Portal</a></li>
+                        <li class="link-node"><a href="https://mapcruzin.com/" target="_blank">MAPcruzin-Shapefile-Portal</a></li>
+                        <li class="link-node"><a href="https://onlinemaps.surveyofindia.gov.in/Home.aspx" target="_blank">Survey of India (Official Maps)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-green-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/global-satellite.jpg" onerror="this.src='https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?q=80&w=600'" alt="Global Satellite" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-green-400 border border-green-500/20">
+                        Global Imagery
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-green-400 transition-colors">Global Satellite & Aerial</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">6 Verified Links</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://worldview.earthdata.nasa.gov/" target="_blank">NASA Worldview (Live Imagery)</a></li>
+                        <li class="link-node"><a href="https://browser.dataspace.copernicus.eu/" target="_blank">Copernicus Data Space (Sentinel)</a></li>
+                        <li class="link-node"><a href="https://map.openaerialmap.org/" target="_blank">OpenAerialMap (Drone Imagery)</a></li>
+                        <li class="link-node"><a href="https://power.larc.nasa.gov/data-access-viewer/" target="_blank">NASA POWER!DAV</a></li>
+                        <li class="link-node"><a href="https://www.planet.com/explorer/" target="_blank">Planet Explorer (Daily)</a></li>
+                        <li class="link-node"><a href="https://earthexplorer.usgs.gov/" target="_blank">USGS EarthExplorer (Landsat)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-purple-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/elevation.jpg" onerror="this.src='https://images.unsplash.com/photo-1548345680-f5475ea5df84?q=80&w=600'" alt="Elevation" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-purple-400 border border-purple-500/20">
+                        DEM Arrays
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-purple-400 transition-colors">Elevation & Tools</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">4 Analytical Tools</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node">
+                            <a href="https://jcallura.github.io/" target="_blank">JCallura Elevation Tool</a>
+                            <p class="text-[9px] text-gray-500 uppercase ml-4 mt-0.5">* Supports SHP, CSV & JSON</p>
+                        </li>
+                        <li class="link-node"><a href="https://www.gpsvisualizer.com/elevation" target="_blank">GPS Visualizer (SRTM/Aster)</a></li>
+                        <li class="link-node"><a href="https://search.asf.alaska.edu/#/" target="_blank">ASF Alaska (DEM Data)</a></li>
+                        <li class="link-node"><a href="https://apps.nationalmap.gov/downloader/" target="_blank">USGS National Map (US DEM)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-indigo-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/3d-visual.jpg" onerror="this.src='https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=600'" alt="3D Visualization" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-indigo-400 border border-indigo-500/20">
+                        Web 3D Scenes
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-indigo-400 transition-colors">3D Visualization & Scenes</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">5 Deep Channels</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://3d-mapper.com/" target="_blank">3D-Mapper (Drone Modeling)</a></li>
+                        <li class="link-node"><a href="https://www.arcgis.com/home/webscene/viewer.html" target="_blank">ArcGIS Scene Viewer (3D Web)</a></li>
+                        <li class="link-node"><a href="https://maps.equatorstudios.com/" target="_blank">Equator Studios (3D Topo)</a></li>
+                        <li class="link-node"><a href="https://www.worldometers.info/world-population/" target="_blank">World-Population Visualization</a></li>
+                        <li class="link-node"><a href="https://livingatlas.arcgis.com/landsatexplorer/#mapCenter=74.26127%2C31.53188%2C9.333&mode=dynamic&mainScene=%7CShort-wave+Infrared+for+Visualization%7C" target="_blank">Landsat Explorer Matrix</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-cyan-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/map-hosting.jpg" onerror="this.src='https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=600'" alt="Map Hosting" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-cyan-400 border border-cyan-500/20">
+                        Vector Tiles
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-cyan-400 transition-colors">Map Hosting & Development</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">3 Infrastructure Units</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://www.maptiler.com/" target="_blank">MapTiler (Vector Tiles)</a></li>
+                        <li class="link-node"><a href="https://extract.bbbike.org/" target="_blank">bbbike (Vector Data Extract)</a></li>
+                        <li class="link-node"><a href="https://diva-gis.org/data.html" target="_blank">DIVA-GIS Engine</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-blue-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/open-data.jpg" onerror="this.src='https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=600'" alt="Open Data" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-blue-400 border border-blue-500/20">
+                        Urban Registries
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-blue-400 transition-colors">Open Data & Urban</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">9 Global Ports</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://www.data.gov.in/" target="_blank">Data.gov.in (OGD India)</a></li>
+                        <li class="link-node"><a href="https://apps.nationalmap.gov/lidar-explorer/#/" target="_blank">USGS Lidar-Explorer</a></li>
+                        <li class="link-node"><a href="https://data.opencity.in/dataset" target="_blank">OpenCity India (Urban Core)</a></li>
+                        <li class="link-node"><a href="https://hsac.org.in/haryana_mussavi/" target="_blank">Haryana Mussavi</a></li>
+                        <li class="link-node"><a href="https://livingatlas.arcgis.com/en/" target="_blank">Esri Living Atlas Global</a></li>
+                        <li class="link-node"><a href="https://nwdp.nwic.gov.in/dataset/" target="_blank">National Water Data Portal</a></li>
+                        <li class="link-node"><a href="https://grammanchitra.gov.in/gm4MVC" target="_blank">Grammanchitra Village Drone</a></li>
+                        <li class="link-node"><a href="https://nwdp.nwic.gov.in/dataset/village-boundary" target="_blank">All India Village Boundary</a></li>
+                        <li class="link-node"><a href="https://censusindia.gov.in/census.website/data/census-tables" target="_blank">National Population Arrays</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-red-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/environment.jpg" onerror="this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=600'" alt="Environment" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-red-400 border border-red-500/20">
+                        Eco Metrics
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-red-400 transition-colors">Environment & Climate</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">7 Active Channels</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://cpcb.nic.in/manual-monitoring/" target="_blank">CPCB Monitoring (Pollution)</a></li>
+                        <li class="link-node"><a href="https://indiawris.gov.in/wris/" target="_blank">India-WRIS (Water System)</a></li>
+                        <li class="link-node"><a href="https://giovanni.gsfc.nasa.gov/giovanni/#service=TmAvMp&starttime=&endtime=" target="_blank">AtmoView Matrix (NASA)</a></li>
+                        <li class="link-node"><a href="https://repository.soilwise-he.eu/cat/collections/metadata:main/items/446ed430-8383-11db-b9b2-000d939bc5d8" target="_blank">FAO-Portal (Soil Core)</a></li>
+                        <li class="link-node"><a href="https://chrsdata.eng.uci.edu/" target="_blank">CHRS Rainfall System</a></li>
+                        <li class="link-node"><a href="https://www.globalforestwatch.org/dashboards/country/IND/12/" target="_blank">Global Forest Watch</a></li>
+                        <li class="link-node"><a href="https://livingatlas.arcgis.com/landcoverexplorer/" target="_blank">Esri Land Cover (LULC)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-pink-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/3d-sites.jpg" onerror="this.src='https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600'" alt="3D Sites" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-pink-400 border border-pink-500/20">
+                        3D Engines
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-pink-400 transition-colors">3D Mapping Visualisation Site</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">4 Render Units</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://streets.gl/" target="_blank">STREETS GL (3D Map Runtime)</a></li>
+                        <li class="link-node"><a href="https://osmbuildings.org/?lat=28.61874&lon=77.21846&zoom=15.6&tilt=30" target="_blank">OSM BUILDING (3D Dynamic)</a></li>
+                        <li class="link-node"><a href="https://3dstreet.app/" target="_blank">3D STREET App</a></li>
+                        <li class="link-node"><a href="https://satellitemap.space/" target="_blank">Satellite Map Space Runtime</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="nft-card bg-[#111015] border border-white/5 rounded-2xl p-4 transition-all duration-300 hover:border-yellow-500/30 group">
+                <div class="relative h-56 rounded-xl overflow-hidden mb-4 image-wrapper">
+                    <img src="images/geology.jpg" onerror="this.src='https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?q=80&w=600'" alt="Geology" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-yellow-400 border border-yellow-500/20">
+                        Lithosphere
+                    </div>
+                </div>
+                <div class="accordion-trigger cursor-pointer flex justify-between items-center py-2">
+                    <div>
+                        <h3 class="font-bold text-lg group-hover:text-yellow-400 transition-colors">Geology & Mining</h3>
+                        <p class="text-gray-500 text-xs mt-0.5">3 Structural Node Networks</p>
+                    </div>
+                    <div class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center border border-white/10 transition-transform duration-300 icon-box">
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </div>
+                </div>
+                <div class="accordion-content h-0 overflow-hidden">
+                    <ul class="space-y-2 pt-4 mt-2 border-t border-white/5">
+                        <li class="link-node"><a href="https://bhukosh.gsi.gov.in/Bhukosh/" target="_blank">GSI Bhukosh (Geological Core)</a></li>
+                        <li class="link-node"><a href="https://soilgrids.org/" target="_blank">Soilgrids Global Engine</a></li>
+                        <li class="link-node"><a href="https://seismo.gov.in/MIS/riseq/earthquake" target="_blank">Earthquake Data (NCS Array)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Suggestion Terminal Panel Box -->
+        <div class="mt-16 bg-gradient-to-r from-purple-900/40 via-[#111015] to-blue-900/40 p-8 rounded-3xl border border-white/10 text-center terminal-box-anim">
+            <div class="w-12 h-12 bg-white/5 border border-white/10 rounded-full flex items-center justify-center text-purple-400 text-lg mx-auto mb-4"><i class="fas fa-lightbulb"></i></div>
+            <p class="text-gray-300 mb-2 font-medium">Kya aapke paas koi naya resource hai?</p>
+            <a href="mailto:ankurverma7496824037@gmail.com" class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-bold hover:opacity-80 transition-opacity text-xl block mb-4 font-mono">
+                ankurverma7496824037@gmail.com
+            </a>
+            <p class="text-xs text-gray-500 max-w-xl mx-auto leading-relaxed">Aap mujhe email karke bhi naye data sources suggest kar sakte hain. Aap ki bataya hua source aapke name se hi mention kiya jayga. (You can also suggest new data sources by email. The source you suggest will be mentioned with your name.)</p>
+        </div>
+
+        <!-- Top Creators / Contributors Wall Section -->
+        <div class="mt-20 contributors-section-anim">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold uppercase tracking-wider mb-2"> Creators </h2>
+                <p class="text-gray-500 text-sm">Key analytical authors contributing architectural blocks to the directory network.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-6">
+                <div class="contributor-card bg-[#111015] border border-white/5 p-6 rounded-2xl flex flex-col items-center hover:bg-white/5 transition-colors group">
+                    <img src="ankur-sir.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Ankur+Verma&background=8b5cf6&color=fff'" class="w-16 h-16 rounded-full object-cover mb-4 border-2 border-purple-500 group-hover:scale-105 transition-transform duration-300">
+                    <h3 class="font-bold text-sm uppercase">Ankur Verma</h3>
+                    <p class="text-xs text-purple-400 font-semibold mt-1">TECHNICAL INSTRUCTOR</p>
+                </div>
+                <div class="contributor-card bg-[#111015] border border-white/5 p-6 rounded-2xl flex flex-col items-center hover:bg-white/5 transition-colors group">
+                    <img src="rakesh-sir.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Rakesh+Chauhan&background=3b82f6&color=fff'" class="w-16 h-16 rounded-full object-cover mb-4 border-2 border-blue-500 group-hover:scale-105 transition-transform duration-300">
+                    <h3 class="font-bold text-sm uppercase">Rakesh Chauhan</h3>
+                    <p class="text-xs text-blue-400 font-semibold mt-1">HOD</p>
+                </div>
+                
+            
+           
+    </main>
+
+    <!-- Global Secure Legal Footer -->
+    <footer class="bg-[#040306] border-t border-white/5 py-12 px-6 relative mt-20">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-[1px] bg-gradient-to-r from-transparent via-purple-500 to-transparent"></div>
+        <div class="max-w-7xl mx-auto text-center">
+            
+            <div class="mb-6 flex flex-col items-center">
+                <h3 class="text-2xl font-black uppercase tracking-widest text-white mb-1">Ankur Verma</h3>
+                
+            </div>
+
+            <div class="flex justify-center mb-6">
+                <div class="flex items-center gap-2.5 bg-green-950/20 px-4 py-1.5 rounded-full border border-green-800/40">
+                    <span class="w-1.5 h-1.5 bg-green-400 rounded-full animate-pulse"></span>
+                    <p class="text-green-400 text-[10px] font-bold uppercase tracking-widest">Verified Property on Google Search Console</p>
+                </div>
+            </div>
+
+            <div class="bg-black/40 border border-red-900/30 p-5 rounded-2xl inline-block max-w-3xl mb-8">
+                <p class="text-red-500/90 text-[11px] leading-relaxed font-mono text-left max-w-2xl">
+                    <span class="bg-red-700 text-white px-1.5 py-0.5 rounded mr-1.5 font-bold uppercase text-[9px]">DMCA Protected</span>
+                    <strong>LEGAL NOTICE:</strong> Unauthorized use, cloning, or distribution of this source code and GIS datasets will lead to an immediate <strong>Legal Notice under the IT Act & Indian Copyright Act, 1957</strong>. Infringements are systematically monitored and reported.
+                </p>
+            </div>
+
+            <div class="pt-6 border-t border-white/5">
+                <p class="text-gray-600 text-[10px] uppercase tracking-[0.3em]">
+                    &copy; 2026 Ankur Verma | Secure Portfolio v3.0
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
